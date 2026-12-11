@@ -1,0 +1,28 @@
+var hconverter_8h =
+[
+    [ "hc_date_s", "structhc__date__s.html", null ],
+    [ "heb_time_s", "structheb__time__s.html", "structheb__time__s" ],
+    [ "hc_calendar_type", "hconverter_8h.html#ab2e9a61a6892e93f715495524b637181", null ],
+    [ "hc_date", "hconverter_8h.html#ad05914392daaa102a0ef2fbf6346164d", null ],
+    [ "hc_day_of_week", "hconverter_8h.html#ad459dce317e77962658ecd25c98b10e2", null ],
+    [ "heb_time", "hconverter_8h.html#ac7a4cd5d0d3b38beae2c34b7ce198938", null ],
+    [ "heb_year_type", "hconverter_8h.html#add5736c8efbe5e180304777603254226", null ],
+    [ "hc_calendar_type", "hconverter_8h.html#acd248779dfe6530e8dcdfe11cd2d107f", null ],
+    [ "hc_day_of_week", "hconverter_8h.html#a83272c3390212c9a1c674b7cf91ad0b2", null ],
+    [ "heb_year_type", "hconverter_8h.html#ab54da9adb7839f0f288f19d203a86197", null ],
+    [ "hc_abs_day_to_gregorian", "hconverter_8h.html#ae6e7e7f046278bd4922e48aee5c148ae", null ],
+    [ "hc_anniversary_for", "hconverter_8h.html#a1f11428cec962fb1a7ce41d3b0f06c53", null ],
+    [ "hc_check", "hconverter_8h.html#abca034b4a5ae59eb219e90af78f5ab92", null ],
+    [ "hc_compute_keviut", "hconverter_8h.html#a40d07c5ebc506be531dde0dd3af8d5bb", null ],
+    [ "hc_compute_molad", "hconverter_8h.html#a2491ba9c9b379e658122add42b96c963", null ],
+    [ "hc_compute_molad_rosh_hashana", "hconverter_8h.html#a035896c667a469ee788f0fa57a4329b2", null ],
+    [ "hc_convert", "hconverter_8h.html#aca386d49511c5533eec4148bf7ce17ee", null ],
+    [ "hc_date_add_days", "hconverter_8h.html#a093aada0d4ee64fefcbbf7ce0acdbf0c", null ],
+    [ "hc_get_day_of_week", "hconverter_8h.html#a2c8efb5672b3dee017b86e6b92feef53", null ],
+    [ "hc_get_heb_year_type", "hconverter_8h.html#a456114fe2c9a00f3a33f7549fe2d190f", null ],
+    [ "hc_get_month_length", "hconverter_8h.html#ad75b5811e0f900e019813c9718c293ad", null ],
+    [ "hc_is_leap_year", "hconverter_8h.html#a01fc2630641468ce282db9affb1bd04f", null ],
+    [ "hc_set_hc_heb_time", "hconverter_8h.html#ad87d645cb135065c039def1e2fc0621d", null ],
+    [ "hc_yahrzeit_for", "hconverter_8h.html#ac506fe5834f5bae7f317480256672bc7", null ],
+    [ "set_hc_date", "hconverter_8h.html#ab2cde7e727e8879e162edb1de5bb4262", null ]
+];

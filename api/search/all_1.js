@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['brief_20public_20header_20file_20for_20hconverter_20library_0',['\brief Public header file for hconverter library.',['../hconverter_8h.html#autotoc_md0',1,'']]]
+  ['candle_5flighting_0',['candle_lighting',['../structhc__zmanim__s.html#a00b366f06a59f6508c01c424a9d54358',1,'hc_zmanim_s']]],
+  ['chatzot_1',['chatzot',['../structhc__zmanim__s.html#a055f9a7bb70baad47a442388743b0166',1,'hc_zmanim_s']]]
 ];
